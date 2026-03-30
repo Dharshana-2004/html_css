@@ -1,0 +1,20 @@
+p::before{
+    content:"😊"
+}
+
+p::after{
+    content:"👍"
+
+}
+
+p::first-line{
+    color:blueviolet;
+}
+
+p::first-letter{
+    font-size: 100px;
+}
+
+li::marker{
+    color: blue;
+}

@@ -1,0 +1,39 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+    height: 300px;
+    width: 550px;
+    border: 1px solid black;
+    overflow: hidden;
+    align-items: center;
+}
+.card>img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+img:hover{
+    transform:scale(1.5);
+    transition:all 1s;
+    /* filter: grayscale(100%); */
+    cursor: pointer;
+}
+.bio{
+    position: fixed;
+    opacity: 0.1;
+    top: 450px;
+    right: 650px;
+    align-items: center;
+    color: rgb(109, 26, 26);
+    
+    /* right: 70px;
+    font-size: 10px; */
+}
+img:hover ~ .bio{
+    transition: all 2s;
+    opacity: 0.9;
+}

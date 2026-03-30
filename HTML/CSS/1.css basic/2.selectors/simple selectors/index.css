@@ -1,0 +1,20 @@
+p{
+    background-color: lightblue;
+}
+
+#pID1{
+    background-color: white
+}
+
+.pClass1{
+    background-color: lightgreen
+}
+
+h1,#pID1,.pClass1{
+    text-align: center;
+}
+
+*{
+    background-color: grey;
+    font: italic;
+}

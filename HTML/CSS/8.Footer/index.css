@@ -1,0 +1,25 @@
+footer{
+    height: 350px;
+    width: 100%;
+    background: black;
+    color:white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    
+}
+
+.footer div{
+    width: 300px;
+}
+.footer #box1 .list{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.footer #box1 .list li{
+    padding: 0px 15px;
+}

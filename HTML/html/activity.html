@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dog on Road</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+    }
+
+    /* Sky */
+    .sky {
+      height: 70vh;
+      background: skyblue;
+      position: relative;
+    }
+
+    /* Cloud */
+    .cloud {
+      width: 90px;
+      height: 40px;
+      background: white;
+      border-radius: 20px;
+      position: absolute;
+      top: 40px;
+      left: -100px;
+      animation: cloudMove 20s linear infinite;
+    }
+
+    /* Road */
+    .road {
+      height: 30vh;
+      background: gray;
+      position: relative;
+    }
+
+    /* Dog image */
+    .dog {
+      width: 80px;
+      position: absolute;
+      bottom: 20px;
+      left: -100px;
+      animation: dogMove 6s linear infinite;
+    }
+
+    /* Animations */
+    @keyframes cloudMove {
+      from { left: -100px; }
+      to { left: 100%; }
+    }
+
+    @keyframes dogMove {
+      from { left: -100px; }
+      to { left: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="sky">
+    <div class="cloud"></div>
+  </div>
+
+  <div class="road">
+    <img src="dog.png" class="dog" alt="Dog">
+  </div>
+
+</body>
+</html>

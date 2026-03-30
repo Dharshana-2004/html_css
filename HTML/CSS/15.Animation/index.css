@@ -1,0 +1,20 @@
+div{
+    height: 150px;
+    width: 150px;
+    background: red;
+    animation: Animation 10s ease-in-out 3s infinite ;
+}
+@keyframes Animation{
+    0%{
+        background: green;
+        transform: rotate(0deg);
+    }
+    50%{
+        background: blue;
+        transform: rotate(65deg);
+    }
+    100%{
+        background: yellow;
+        transform: scale(0.5);
+    }
+}

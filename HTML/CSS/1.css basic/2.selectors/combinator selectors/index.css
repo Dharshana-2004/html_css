@@ -1,0 +1,20 @@
+/*Descendent*/
+div p{
+    color: red;
+}
+
+/*child*/
+div > p{
+    background: #000;
+}
+
+/*Adjacent*/
+div + p{
+    color: aqua;
+}
+
+/*general*/
+div ~ p{
+    background-color: blue;
+}
+

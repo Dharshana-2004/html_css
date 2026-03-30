@@ -1,0 +1,25 @@
+h1{
+    color: maroon;
+    text-align: center ;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-color: black;
+    text-shadow: 3px 3px 3px black;
+}
+
+p{
+    text-align: justify;
+    word-spacing: 10px;
+    letter-spacing: 2px;    
+}
+
+input{
+    text-overflow: ellipsis;
+}
+
+div{
+    border: 2px solid black;
+    width: 300px;
+    word-wrap: break-word;
+
+}

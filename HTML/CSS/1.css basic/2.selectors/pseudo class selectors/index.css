@@ -1,0 +1,21 @@
+@import url(./child.css);
+a:visited{
+    color: blue;
+}
+
+a:link{
+    color:aquamarine;
+}
+
+a:active{
+    color:red;
+}
+
+input:focus{
+    caret-color: blue;
+}
+
+h1:hover{
+    color: chocolate;
+    cursor: pointer;
+}

@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+.navbar{
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    line-height: 80px;
+    position: sticky;
+    top: 0;
+}
+#check,.checked{
+    display: none;
+}
+.list{
+    display: flex;
+    list-style: none;
+}
+.list li{
+    padding: 0px 20px;
+}
+
+@media screen and (max-width: 700px){
+    .list{
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        background: linear-gradient(rgb(248, 145, 162),rgb(98, 98, 192));
+        height: 100vh;
+        top: 80px;
+        left: 100%;
+        width: 100%;
+        transition: all 1.5s;
+
+    }
+    .checked{
+        display: block;
+        font-size: 30px;
+    }
+
+    #check:checked ~ .list{
+        left: 70%;
+    }
+}
+

@@ -1,0 +1,26 @@
+/* div{
+    background: crimson;
+    height: 100vh;
+    width: 100%;
+} */
+
+/* div{
+    background: linear-gradient(45deg, crimson,black,red);
+    height: 100vh;
+    width: 100%;
+} */
+
+/* div{
+    background: radial-gradient(rgb(60, 58, 58),black,crimson,rgb(151, 97, 97));
+    height: 100vh;
+    width: 100%;
+} */
+
+div{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/013/087/516/small/diagonal-golden-line-glass-cube-on-black-background-illustration-of-website-banner-poster-sign-corporate-business-social-media-post-billboard-agency-advertising-media-motion-video-animation-wave-vector.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}

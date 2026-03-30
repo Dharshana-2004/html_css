@@ -1,0 +1,21 @@
+p:first-child{
+    color: aqua;
+}
+
+p:nth-child(2){
+    color:blueviolet
+}
+span:first-of-type{
+    background-color: red;
+}
+span:last-of-type{
+    color: chartreuse;
+}
+
+p:nth-child(5){
+    background: #be1d1d;
+}
+
+p:last-child{
+    color: #be1d1d;
+}

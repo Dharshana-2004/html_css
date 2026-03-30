@@ -1,0 +1,27 @@
+.card :is(h1, h2, h3){
+    color: red;
+}
+
+button{
+    background: rgb(8, 1, 84);
+    color: rgb(209, 208, 209);
+    border: none;
+}
+
+button:not(.primary){
+    background: green;
+    color: thistle;
+}
+
+/* body:has(.primary){
+    background: black;
+} */
+
+/* .card:has(h1){
+    border: 2px solid red;
+} */
+
+
+:where(button){
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
